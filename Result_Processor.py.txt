@@ -1,0 +1,30 @@
+STUDENT RESULT PROCESSOR
+
+
+PRE-STUDENT AVERAGE & GRADE
+
+1. Amina Bello - Average: 89.60, Grade: A
+2. Ibrahim Musa - Average: 81.60, Grade: A
+3. Fatima Sani - Average: 73.00, Grade: A
+4. Chidi Okafor - Average: 71.00, Grade: A
+5. Ngozi Eze - Average: 69.20, Grade: B
+6. Blessing Effiong - Average: 57.80, Grade: C
+7. Tunde Adeyemi - Average: 46.20, Grade: D
+8. Emeka Nwankwo - Average: 41.60, Grade: F
+
+Passed: 6
+Failed: 2
+
+STUDENT AVERAGE
+
+Mathematics: 66.75
+English: 67.88
+Physics: 64.38
+Chemistry: 64.75
+Biology: 67.50
+
+Hardest Subject: Physics
+Easiest Subject: English
+
+Top Student: Amina Bello
+Top Average: 89.60
